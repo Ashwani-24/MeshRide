@@ -1,0 +1,69 @@
+
+> server@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: GPS schema rejects out-of-range coordinates
+ok 1 - GPS schema rejects out-of-range coordinates
+  ---
+  duration_ms: 5.389678
+  type: 'test'
+  ...
+# Subtest: SOS model has scoped event-id uniqueness
+ok 2 - SOS model has scoped event-id uniqueness
+  ---
+  duration_ms: 8.731093
+  type: 'test'
+  ...
+# Socket.IO server initialized successfully
+# Subtest: health endpoint and protected routes reject unauthenticated access
+ok 3 - health endpoint and protected routes reject unauthenticated access
+  ---
+  duration_ms: 84.430935
+  type: 'test'
+  ...
+# Subtest: Socket.IO rejects a client without access token
+ok 4 - Socket.IO rejects a client without access token
+  ---
+  duration_ms: 99.050304
+  type: 'test'
+  ...
+# Subtest: Haversine: same point and approximately 1.11 km per 0.01 degree latitude
+ok 5 - Haversine: same point and approximately 1.11 km per 0.01 degree latitude
+  ---
+  duration_ms: 0.998759
+  type: 'test'
+  ...
+# Subtest: separation requires new measurements spanning 15 seconds
+ok 6 - separation requires new measurements spanning 15 seconds
+  ---
+  duration_ms: 0.31298
+  type: 'test'
+  ...
+# Subtest: stale, missing, inaccurate and future measurements do not establish separation
+ok 7 - stale, missing, inaccurate and future measurements do not establish separation
+  ---
+  duration_ms: 0.184798
+  type: 'test'
+  ...
+# Subtest: uncertainty cannot silently resolve an existing alert
+ok 8 - uncertainty cannot silently resolve an existing alert
+  ---
+  duration_ms: 0.124617
+  type: 'test'
+  ...
+# Subtest: accuracy margin prevents a false threshold crossing
+ok 9 - accuracy margin prevents a false threshold crossing
+  ---
+  duration_ms: 0.402234
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 655.683472
